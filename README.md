@@ -2,7 +2,19 @@
 
 A professional, FAANG-level React application for learning frontend development terms. Built with modern web technologies and featuring a sleek dark theme with glassmorphism design.
 
-![Frontend Glossary App](https://img.shields.io/badge/React-18.2.0-blue) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3.2-blue) ![License](https://img.shields.io/badge/License-MIT-green)
+| ![Image1](https://github.com/user-attachments/assets/9ec580f1-9a41-4a1b-9f50-53391c0cb099) | ![Image2](https://github.com/user-attachments/assets/1adb0898-9570-4e74-9606-7fedc10d4c67) |
+|:--------------------------------------------------------:|:--------------------------------------------------------:|
+
+| ![Image1](https://github.com/user-attachments/assets/731f32c6-5dcc-4562-a338-5373c1fd593c) | ![Image2](https://github.com/user-attachments/assets/93312ce5-144d-4527-b0c5-b214ef3ff5bc) |
+|:--------------------------------------------------------:|:--------------------------------------------------------:|
+
+| ![Image1](https://github.com/user-attachments/assets/6f97cf26-5743-4012-b1a2-a5709850d244) | ![Image2](https://github.com/user-attachments/assets/a0a74a4d-43f2-4241-8f10-447c92361f59) |
+|:--------------------------------------------------------:|:--------------------------------------------------------:|
+
+| ![Image1](https://github.com/user-attachments/assets/bf038159-923b-49a6-a935-ae4a1034b27d) |
+|:--------------------------------------------------------:|
+
+
 
 ## ✨ Features
 
